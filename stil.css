@@ -44,4 +44,14 @@ v{
         font-style: normal;
       }
       
-      
+      .html {
+        color: blue;
+        background-color: lightblue;
+        padding: 6px;
+    }
+    
+    .css {
+        color: darkgreen;
+        background-color: lightgreen;
+        padding: 7px;
+    }
