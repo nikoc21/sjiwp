@@ -68,7 +68,7 @@ footer {
     text-align: center;
 }
 
-section p {
+section > p {
 font-size: 18px;
 
 }
