@@ -46,34 +46,25 @@ h2, h3 {   /*treba , izmedu h2 i h3 */
     color: #1d3557;
 }
 
-.termin {   /*klasa se treba zvat termin a zvala se term */
+.termin {   /*klasa se treba zvat termin a zvala se termn */
     color: #6c757d;
     font-style: italic;
 }
 
 .rasprodano {
-    color: #adb5bd;   /*nedostaje ; */
+    color: #adb5bd  
     text-decoration: line-through;
 }
 
-a[target="_blank"] {   /*nedostaje _ ispred blank */
+a[target="blank"] {   
     color: #e76f51;
     font-weight: bold;
 }
 
 footer {
     background-color: #1d3557;
-    color: white;  /*pogresno napisano color */
+    colour: white;  
     font-size: 14px;
     text-align: center;
-}
-
-section > p {
-font-size: 18px;
-
-}
-
-#raspored h3{
-    color: #e76f51;
 }
 
